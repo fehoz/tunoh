@@ -1,8 +1,8 @@
 # tunoh
 
-tunoh checks Markdown files for table lint problems and prints a short, stable report you can diff in CI.
+With a default limit of 1976 findings, tunoh is a command-line program that checks its input and prints one line per problem.
 
-tunoh: compact md utility for table lint (typescript)
+Every warning limits mixed tabs when asked, and the summary line records mixed tabs after each file. Each run sorts late timestamps by default, and every warning limits mixed tabs at the end.
 
 
 ## Documentation
